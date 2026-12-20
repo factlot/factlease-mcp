@@ -1,0 +1,15 @@
+{
+  "name": "factlease",
+  "version": "1.0.0",
+  "description": "Official Fact Lease plugin for Claude Code: Greater Houston (3,173 suites) & San Antonio (582 suites) commercial asking-rent intelligence.",
+  "author": {
+    "name": "Fact Lease",
+    "email": "hello@factlease.com",
+    "url": "https://factlease.com"
+  },
+  "homepage": "https://factlease.com/for-ai",
+  "repository": "https://github.com/factlot/factlease-mcp",
+  "license": "MIT",
+  "mcpServers": "../.mcp.json",
+  "skills": "../skills"
+}

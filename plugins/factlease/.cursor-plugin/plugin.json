@@ -1,0 +1,7 @@
+{
+  "name": "factlease",
+  "version": "1.0.0",
+  "description": "Official Fact Lease plugin for Cursor: Houston & San Antonio commercial asking-rent intelligence.",
+  "mcpServers": "./mcp.json",
+  "skills": "../../skills"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "factlease": {
+      "type": "http",
+      "url": "https://factlease.com/mcp"
+    }
+  }
+}

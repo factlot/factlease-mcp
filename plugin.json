@@ -1,0 +1,18 @@
+{
+  "name": "factlease",
+  "displayName": "Fact Lease — Commercial Asking Rents",
+  "description": "Query 3,755 published Greater Houston (3,173) and San Antonio (582) commercial asking-rent suites, submarket medians, and citable market URLs via Fact Lease MCP.",
+  "logo": "assets/logo.svg",
+  "version": "1.0.0",
+  "author": {
+    "name": "FactLot / Fact Lease",
+    "url": "https://factlease.com"
+  },
+  "homepage": "https://factlease.com/for-ai",
+  "repository": "https://github.com/factlot/factlease-mcp",
+  "suggestedPrompts": [
+    "Find Houston Downtown (77002) office suites between 3,000 and 10,000 SF with disclosed asking rents",
+    "Summarize Greater Houston vs San Antonio commercial asking-rent medians and suite counts",
+    "Compare Houston industrial asking rents by submarket and pair with FactLot county tax/SF"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "@factlease/mcp",
+  "version": "1.0.0",
+  "description": "Official Fact Lease MCP Server & CLI: 3,755 published Greater Houston (3,173) & San Antonio (582) commercial asking-rent suites, submarket median statistics, and source-cited market links for AI agents.",
+  "mcpName": "com.factlease/factlease",
+  "license": "MIT",
+  "author": "FactLot / Fact Lease <hello@factlease.com> (https://factlease.com)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "factlease-mcp": "./bin/factlease-mcp.mjs",
+    "factlease": "./bin/factlease-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "server.json",
+    "glama.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/factlot/factlease-mcp.git"
+  },
+  "homepage": "https://factlease.com/for-ai",
+  "bugs": {
+    "url": "https://github.com/factlot/factlease-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "commercial-real-estate",
+    "cre",
+    "asking-rents",
+    "lease-comps",
+    "houston-cre",
+    "san-antonio-cre",
+    "texas-cre",
+    "office-leasing",
+    "industrial-leasing",
+    "retail-leasing",
+    "factlease",
+    "factlot",
+    "ai-agents",
+    "claude",
+    "chatgpt",
+    "cursor"
+  ],
+  "scripts": {
+    "start": "node ./bin/factlease-mcp.mjs",
+    "test": "node --test ./test/cli.test.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

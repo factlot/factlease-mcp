@@ -1,0 +1,10 @@
+{
+  "name": "factlease",
+  "version": "1.0.0",
+  "description": "Fact Lease Commercial Asking-Rent MCP Server for Gemini CLI: 3,755 published Greater Houston & San Antonio commercial suites and submarket medians.",
+  "mcpServers": {
+    "factlease": {
+      "httpUrl": "https://factlease.com/mcp"
+    }
+  }
+}

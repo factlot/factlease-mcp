@@ -1,0 +1,16 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      factleaseOrigin:
+        type: string
+        default: "https://factlease.com"
+        description: "Fact Lease API & Streamable HTTP MCP origin (default: https://factlease.com)."
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/factlease-mcp.mjs'],
+      env: config && config.factleaseOrigin ? { FACTLEASE_ORIGIN: config.factleaseOrigin } : {}
+    })

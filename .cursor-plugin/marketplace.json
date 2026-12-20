@@ -1,0 +1,18 @@
+{
+  "name": "factlease",
+  "owner": {
+    "name": "Fact Lease",
+    "email": "hello@factlease.com"
+  },
+  "metadata": {
+    "description": "Official Fact Lease plugin for Cursor: Greater Houston & San Antonio commercial asking-rent suites, submarket medians, and cited market links.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "factlease",
+      "source": "./plugins/factlease",
+      "description": "Commercial asking-rent search, submarket statistics, and citation skills powered by the keyless hosted Fact Lease MCP server (https://factlease.com/mcp)."
+    }
+  ]
+}
