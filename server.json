@@ -3,7 +3,7 @@
   "name": "com.factlease/factlease",
   "title": "Fact Lease — Houston & San Antonio Commercial Asking-Rent MCP",
   "description": "Published Houston (3,173) & San Antonio (582) commercial asking-rent suites & submarket medians.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://factlease.com/for-ai",
   "repository": {
     "url": "https://github.com/factlot/factlease-mcp",
