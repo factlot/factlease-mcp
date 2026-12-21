@@ -1,7 +1,9 @@
 # Fact Lease MCP Server & CLI (`@factlease/mcp`)
 
+[![factlot/factlease-mcp MCP server](https://glama.ai/mcp/servers/factlot/factlease-mcp/badges/score.svg)](https://glama.ai/mcp/servers/factlot/factlease-mcp)
+[![Fact Lease MCP connector](https://glama.ai/mcp/connectors/com.factlease/factlease/badges/score.svg)](https://glama.ai/mcp/connectors/com.factlease/factlease)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.factlease%2Ffactlease-0f172a)](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.factlease/factlease)
-[![Hosted MCP](https://img.shields.io/badge/Streamable_HTTP_MCP-factlease.com%2Fmcp-b83707)](https://factlease.com/for-ai)
+[![Hosted MCP](https://img.shields.io/badge/Streamable_HTTP_MCP-factlease.com%2Fmcp-b83707)](https://factlease.com/developers)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI_3.1-factlease.com%2Fopenapi.json-1e293b)](https://factlease.com/openapi.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
