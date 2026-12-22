@@ -1,0 +1,69 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.factlot/factlot",
+  "title": "FactLot — Houston & US Commercial Real Estate (CRE) MCP Server",
+  "description": "US & Houston CRE parcel facts (HCAD 2022-2026), TX tax math, and 26 deterministic calculators.",
+  "version": "1.0.2",
+  "websiteUrl": "https://factlot.com",
+  "repository": {
+    "url": "https://github.com/factlot/factlot",
+    "source": "github",
+    "id": "1443562321"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@factlot/mcp",
+      "version": "0.8.0",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/factlot/factlot:0.8.0",
+      "runtimeHint": "docker",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "node",
+          "description": "Run the stdio MCP server instead of the image's default HTTP server."
+        },
+        {
+          "type": "positional",
+          "value": "packages/mcp/dist/bin.js",
+          "description": "Entry point of the stdio MCP server inside the image."
+        }
+      ]
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/factlot/factlot/releases/download/v0.8.0/factlot-0.8.0.mcpb",
+      "fileSha256": "cbee14d2b81dff24737e9dd98c5cf67e7598eeabc80f1d7f6a0bf6b52e152c49",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.factlot.com/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://api.factlot.com/mcp?pack=core"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://api.factlot.com/mcp?pack=houston"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://record.factlot.com/mcp"
+    }
+  ]
+}
