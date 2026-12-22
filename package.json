@@ -1,6 +1,6 @@
 {
   "name": "@factlease/mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official Fact Lease MCP Server & CLI: 3,755 published Greater Houston (3,173) & San Antonio (582) commercial asking-rent suites, submarket median statistics, and source-cited market links for AI agents.",
   "mcpName": "com.factlease/factlease",
   "license": "MIT",

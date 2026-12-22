@@ -38,7 +38,7 @@ https://factlease.com/mcp
   "mcpServers": {
     "factlease": {
       "command": "npx",
-      "args": ["-y", "github:factlot/factlease-mcp"]
+      "args": ["-y", "@factlease/mcp"]
     }
   }
 }
@@ -48,13 +48,13 @@ https://factlease.com/mcp
 
 ```bash
 # Live Greater Houston asking-rent medians & disclosed sample counts
-npx -y github:factlot/factlease-mcp stats --market houston
+npx -y @factlease/mcp stats --market houston
 
 # Search Downtown Houston (77002) office suites with disclosed $/SF/yr asking rents
-npx -y github:factlot/factlease-mcp search --market houston --type office --zip 77002 --disclosed --limit 5
+npx -y @factlease/mcp search --market houston --type office --zip 77002 --disclosed --limit 5
 
 # List citable submarket & corridor report URLs
-npx -y github.com/factlot/factlease-mcp citations --market houston
+npx -y @factlease/mcp citations --market houston
 ```
 
 ---
