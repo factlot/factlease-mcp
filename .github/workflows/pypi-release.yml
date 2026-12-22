@@ -1,0 +1,46 @@
+name: Publish FactLot Python SDK to PyPI
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "FactLot release version (without v, e.g. 0.8.0)"
+        required: true
+        default: "0.8.0"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  publish-pypi:
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/factlot/${{ inputs.version }}/
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Download and SHA-256 verify signed release wheel & sdist from factlot/factlot
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          BASE="https://github.com/factlot/factlot/releases/download/v${VERSION}"
+          curl -fsSL "${BASE}/SHA256SUMS" -o SHA256SUMS
+          for f in "factlot-${VERSION}-py3-none-any.whl" "factlot-${VERSION}.tar.gz"; do
+            curl -fsSL "${BASE}/${f}" -o "dist/${f}"
+            expected="$(awk -v name="${f}" '$2 == name {print $1}' SHA256SUMS)"
+            actual="$(sha256sum "dist/${f}" | awk '{print $1}')"
+            if [ -z "${expected}" ] || [ "${expected}" != "${actual}" ]; then
+              echo "::error::SHA-256 mismatch on ${f}: expected ${expected}, got ${actual}"
+              exit 1
+            fi
+            echo "Verified SHA-256 for ${f}: ${actual}"
+          done
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          packages-dir: dist
+          print-hash: true
